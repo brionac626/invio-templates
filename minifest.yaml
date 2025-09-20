@@ -1,0 +1,8 @@
+schema: 1
+id: tw-template
+name: 台灣版
+version: 1.0.0
+invio: ">=0.1.0"
+html:
+  path: taiwan-template.html
+  url: https://github.com/brionac626/invio-templates/blob/main/taiwan-template.html
